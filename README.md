@@ -1,28 +1,32 @@
-# 🧰 DevPocket - Ferramentas pro dev, no bolso
+# 💻 NEXUS File Manager
 
-O DevPocket é um aplicativo Android extremamente leve (apenas 12KB!) e 100% offline que reúne ferramentas essenciais para o dia a dia de programadores e desenvolvedores.
+Um aplicativo Android completo para gerenciamento de arquivos, com interface limpa e foco em usabilidade. 
+
+O grande diferencial deste projeto é que ele foi **idealizado e arquitetado inteiramente de um celular Android (sem PC)**. Uma prova de que a limitação de hardware não define a capacidade de um desenvolvedor.
 
 ## 🚀 Funcionalidades
-
-- **Formatador JSON:** Valida e formata JSONs com feedback visual de erro.
-- **Gerador de Senha:** Cria senhas seguras personalizadas (tamanho e caracteres).
-- **Gerador de UUID:** Gera identificadores únicos universais (v4).
-- **Conversor de Cor:** Converte HEX para RGB e mostra o preview da cor em tempo real.
-- **Conversor Base64:** Codifica e decodifica textos em Base64 instantaneamente.
-
-## 📱 Como instalar o App (APK)
-1. Vá até a aba [Releases](https://github.com/nomeusuariotest/repository/releases) deste repositório.
-2. Baixe o arquivo `DevPocket.apk`.
-3. No celular Android, permita a instalação de fontes desconhecidas e instale o APK.
-4. Pronto! O app roda totalmente offline.
+- **Leitura de Armazenamento:** Acesso aos diretórios internos do Android (Downloads, Documentos, Imagens, etc).
+- **Gestão de Arquivos:** Criar, editar e apagar arquivos e pastas (com exclusão recursiva).
+- **Visualização:** Abre arquivos de texto, códigos e imagens nativamente.
+- **Busca Rápida:** Filtro inteligente de arquivos por nome.
+- **Design Intuitivo:** Interface inspirada em gerenciadores de arquivos clássicos, com navegação fluida.
 
 ## 🛠️ Tecnologias Utilizadas
-- HTML5, CSS3 e JavaScript puro (Vanilla JS).
-- Empacotado para Android via WebView (APK gerado sem uso de frameworks pesados).
-- **Desenvolvido inteiramente de um celular Android (Zero PC).**
+- **Frontend:** HTML5, CSS3, JavaScript (Vanilla).
+- **Nativo (Android):** Java, WebView, Gradle e AndroidManifest.
+- **APIs:** File System Access API (para navegador) e ponte Java (para APK).
 
-## 💻 Como rodar a versão Web (Código fonte)
-Basta abrir o arquivo `index.html` em qualquer navegador moderno, não precisa de servidor.
+## 🌐 Teste Online (Web Version)
+Acesse a versão web funcional rodando direto no navegador:
+👉 **[Clique aqui para testar no GitHub Pages](COLE_AQUI_O_LINK_DO_GITHUB_PAGES)**
+
+## 📱 Baixe o APK
+O aplicativo está disponível para instalação Android na aba de [Releases](https://github.com/nomedeusuario12332-netizen/devpocket1/releases).
+
+## 📦 Estrutura do Repositório
+- `index.html`: Código-fonte da interface e lógica do app.
+- `NEXUS_FM_codigo_fonte.zip`: Projeto Android completo (para compilação).
+- `LICENSE`: Licença de uso.
 
 ## 📜 Licença
-Este projeto está sob a licença MIT.
+Este projeto está sob a licença MIT. Sinta-se livre para estudar, modificar e usar.
