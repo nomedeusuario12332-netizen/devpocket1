@@ -18,7 +18,7 @@ O grande diferencial deste projeto é que ele foi **idealizado e arquitetado int
 
 ## 🌐 Teste Online (Web Version)
 Acesse a versão web funcional rodando direto no navegador:
-👉 **[Clique aqui para testar no GitHub Pages](COLE_AQUI_O_LINK_DO_GITHUB_PAGES)**
+👉 **[Clique aqui para testar no GitHub Pages](https://nomedeusuario12332-netizen.github.io/devpocket1/)**
 
 ## 📱 Baixe o APK
 O aplicativo está disponível para instalação Android na aba de [Releases](https://github.com/nomedeusuario12332-netizen/devpocket1/releases).
